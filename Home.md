@@ -11,6 +11,5 @@ https://www.readworks.org/article/Immigrant-Inventors/7ac00c20-6e8d-4938-beb2-0c
 셀레니움 사용해서 데이터크롤링하는 방법을 생각해볼 수 있음
 
 
-모델 아키텍처 수정
-
+모델 아키텍처 수정, 및 Deployment 용이하게 전체 코드 재구성
 
